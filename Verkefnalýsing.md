@@ -1,4 +1,3 @@
-## Verkefnalýsing
 Íslenskt tölvuleikjaupplýsingaapp sem gefur lýsingu ákveðinns leiks, framleiðanda og hvar hann fæst; þá væri fínt að bæta við staðsetningu á kort.<br><br>
 Einnig á að vera hægt að bæta honum við óskarlista og gefa síðan lýsingu á fleiri vel mælta leiki svipaða leiki og sá valdi ásamt seríu.<br><br>
 Þar að auki væri fínt að athuga hvaða leikjatölvur hægt væri að spila hann því að sumar þeirra eru endurgerðar eða mögulega passa í fleira en eina leikjatölvu; t.d. gamecube-leikir spilast í wii og gameboy-leikir spilast í GBA (ekki má gleyma hinum glænýja AnaloguePocket)...<br><br>
