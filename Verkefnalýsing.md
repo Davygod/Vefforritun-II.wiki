@@ -2,11 +2,12 @@
 
 ### Sem "Notandi" vil ég:
 * Skoða tölvuleik í eftirfarandi leikjatölvu, hver saga hennar er og gagnrýni og hvort ég mæli með að gera hann nógu frægann þannig að hægt verði að bæta við íslensku talsetningu ef mögulegt
-* Geta bætt við mína eigin lýsingu á leikinn ásamt heimildum og/eða bæta við nýjann leik ásamt heimildum, og birta
+* Geta bætt við mína eigin lýsingu á leikinn ásamt heimildum og/eða bæta við nýjann leik ásamt heimildum, og að lokum birta
 * Geta búið til aðgang til þess að hafa leyfi til að bæta við umsagnir og dóma, fengið tilkynningar um hvernig þær fóru og hvort ég vilji svara þeim
 * Geta búið til aðgang með öðrum forritum eins og Google, Facebook og Discord
 * Geta skoðað nýjustu fréttir á heimasíðu þ.á.m. nýjar hugmyndir, uppákomur og fleira
 * Getað haft samband við stjórnendur vefsíðunnar ef ég lendi í vandræðum með hana eða vil koma fram einhverja tillögu um kosti hennar og galla sem þurfi að laga
+* Sjá gullnu reglur augljóslega á síðunni svo ég geri ekki eitthvað af mér annaðhvort í vinnslu eða í umsögnum
 
 ### "Stjórnandinn" verður: 
 * Að geta sett gullnar reglur fyrir notendur
