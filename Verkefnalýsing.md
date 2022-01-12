@@ -1,11 +1,19 @@
-Íslenskt tölvuleikjaupplýsingaapp fyrir íslenska aðdáendur (helst fullorðna) sem gefur lýsingu ákveðinns leiks sem þeir hafa spilað þegar þeir voru yngri og vilja endurrifja næstu kynslóðum. Síðan á einnig að fjalla um framleiðendurna, hvar hann fæst og hvort hann sé í hæfi til að vera þýddur með íslensku tali þar sem íslenska málið þarf að haldast<br><br>
+Íslenskt tölvuleikjaupplýsingaapp fyrir íslenska aðdáendur (helst fullorðna) sem gefur lýsingu ákveðinns leiks sem þeir hafa spilað þegar þeir voru yngri og vilja endurrifja næstu kynslóðum. Einnig að fjalla um framleiðendur og útgefendur leiksins, hvar hann fæst og hvort hann sé í hæfi til að vera þýddur með íslensku tali fyrir börn sem skilja ekki ensku.<br><br>
 
-Sem "Notandi" vil ég:
-* Skoða tölvuleik í eftirfarandi leikjatölvu, hver saga hennar er og gagnrýni og hvort ég mæli með að gera hann nógu frægan til endurkomu með íslensku talsetningu
-* Bæta við mína eigin lýsingu á leikinn, eða bæta við nýjan leik, og birta
-* Búa til aðgang til þess að hafa leyfi til að bæta við umsagnir og dóma, fengið tilkynningar um hvernig þær fóru og hvort ég vilji svara þeim
+### Sem "Notandi" vil ég:
+* Skoða tölvuleik í eftirfarandi leikjatölvu, hver saga hennar er og gagnrýni og hvort ég mæli með að gera hann nógu frægann þannig að hægt verði að bæta við íslensku talsetningu ef mögulegt
+* Geta bætt við mína eigin lýsingu á leikinn ásamt heimildum og/eða bæta við nýjann leik ásamt heimildum, og birta
+* Geta búið til aðgang til þess að hafa leyfi til að bæta við umsagnir og dóma, fengið tilkynningar um hvernig þær fóru og hvort ég vilji svara þeim
+* Geta búið til aðgang með öðrum forritum eins og Google, Facebook og Discord
+* Geta skoðað nýjustu fréttir á heimasíðu þ.á.m. nýjar hugmyndir, uppákomur og fleira
+* Getað haft samband við stjórnendur vefsíðunnar ef ég lendi í vandræðum með hana eða vil koma fram einhverja tillögu um kosti hennar og galla sem þurfi að laga
 
-Sumir notendur sem hafa aðgang mega bæta við umsögn (review) um leikina ef þeir vilja en stjórnandinn verður að setja reglu um að gera þær áreiðanlegar; notendurnir verða að hafa einhverja reynslu eða þekkingu um leikinn og gefa út heimildir því að annars þyrfti stjórnandinn að eyða þeim.<br><br>
-Ef notendur eru skráðir með tölvupóst þá ætti að vera hægt að fá tilkynningar frá síðunni ef t.d. einhverjar af umsögnum þeirra hafi verið eyddar og ástæðuna fyrir það. Ef þeim sé ósammála eða þurfa nánari útskýringu mega þau svara póstinum.<br><br>
-Það vantar að finna út fleiri flóknari bætingar í hugmyndina ásamt forritunarmál eins og html/css<br><br>
+### "Stjórnandinn" verður: 
+* Að geta sett gullnar reglur fyrir notendur
+   1. Notendurnir verða að hafa einhverja reynslu eða þekkingu um leikinn og gefa út heimildir því að annars þyrfti stjórnandinn að eyða þeim
+   1. Ef notendur eru skráðir með tölvupóst þá ætti að vera hægt að fá tilkynningar frá síðunni ef t.d. einhverjar af umsögnum þeirra hafi verið eyddar og ástæðuna fyrir það. Þeir mega samt svara póstunum ef það er eitthvað sem þeir vilja útskýra eða andmæla.
+   1. Að geta ógilt aðgang á notendum sem frömdu einhver afbrot á vefsíðunni (sjá neðar) _**og**_ getað sent kæru
+
+**Aðvörun**: Notkun á samræðiskenningum, blótssyrði eða aðrar óviðeigandi hegðanir gagnvart öðrum eru stranglega bannaðar. Nokkur þessara brota geta gert aðgang afbrotamannsins ógildann ásamt og/eða ákæru eftir alvarleika brotsins<br><br>
+
 
