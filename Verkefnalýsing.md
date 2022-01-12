@@ -5,9 +5,9 @@ Með öðrum orðum: þetta er samfélagslegvefsíða sem notendur kynna leiki s
 
 ### Sem "Notandi" vil ég:
 * skoða kynningu tölvuleiks í eftirfarandi leikjatölvu og fyrirtæki, hver saga hennar er og gagnrýni og hvort ég mæli með að gera hann nógu frægann þannig að hægt verði að bæta við íslensku talsetningu ef mögulegt
-* geta bætt við mína eigin umsögn á leikinn ásamt heimildum og/eða bæta við nýjann leik ásamt heimildum í vefsíðuna, og að lokum birta
+* geta bætt við mína eigin umsögn á leikinn ásamt heimildum og/eða bæta við nýjann leik ásamt heimildum í vefsíðuna, og bæta við myndefni og/eða myndbönd til nánari lýsingar og vakið áhuga hjá hinum notendunum
 * geta búið til aðgang til þess að hafa leyfi til að bæta við umsagnir og dóma, fengið tilkynningar um hvernig þær fóru og hvort ég vilji svara þeim
-* geta búið til aðgang með öðrum forritum eins og Google, Facebook og Discord
+* geta búið til aðgang með öðrum forritum eins og Google, Facebook og Discord til að létta fyrir innskráningu mína
 * geta skoðað nýjustu fréttir á heimasíðu þ.á.m. nýjar hugmyndir, uppákomur og fleira
 * getað haft samband við stjórnendur vefsíðunnar ef ég lendi í vandræðum með hana eða vil koma fram einhverja tillögu um kosti hennar og galla sem þurfi að laga
 * sjá gullnu reglur augljóslega á síðunni svo ég geri ekki eitthvað af mér annaðhvort í vinnslu eða í umsögnum
