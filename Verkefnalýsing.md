@@ -1,5 +1,5 @@
 Íslenskt tölvuleikjaupplýsingaapp fyrir íslenska aðdáendur (helst fullorðna) sem gefur lýsingu ákveðinns leiks sem þeir hafa spilað þegar þeir voru yngri og vilja endurrifja næstu kynslóðum. Fjallað er einnig um framleiðendur og útgefendur leiksins, hvar hann fæst og hvort hann sé í hæfi til að vera þýddur með íslensku tali fyrir börn sem skilja ekki ensku.<br><br>
-Með öðrum orðum: þetta er samfélagslegvefsíða sem notendur kynna leiki sem þeir hafa spilað eða lært um til þess að meta um hvort hægt sé að talsetja þá yfir á íslensku fyrir yngri börn sem vilja spila leikina með íslensku tali heldur enn ensku
+Með öðrum orðum: þetta er samfélagslegvefsíða sem notendur kynna leiki sem þeir hafa spilað eða lært um til þess að meta um hvort hægt sé að talsetja þá yfir á íslensku fyrir yngri börn sem vilja spila leikina með íslensku tali heldur enn ensku. Ef þeir hafa ekki tíma til að búa til kynningu þá má í staðinn búa til beiðni fyrir hugmynd á leik sem væri sniðugt að kynna um.
 
 **Aðvörun**: Notkun á samræðiskenningum, blótssyrði eða aðrar óviðeigandi hegðanir gagnvart öðrum eru stranglega bannaðar. Nokkur þessara brota geta gert aðgang afbrotamannsins ógildann og hætt þeim einnig á ákæru eftir alvarleika brotsins<br>
 
@@ -11,6 +11,7 @@ Með öðrum orðum: þetta er samfélagslegvefsíða sem notendur kynna leiki s
 * geta skoðað nýjustu fréttir á heimasíðu þ.á.m. nýjar hugmyndir, uppákomur og fleira
 * getað haft samband við stjórnendur vefsíðunnar ef ég lendi í vandræðum með hana eða vil koma fram einhverja tillögu um kosti hennar og galla sem þurfi að laga
 * sjá gullnu reglur síðunnar augljóslega á síðunni sem aðvörun _**áður**_ enn ég ætla að búa til hugmynd mína svo ég geri ekki eitthvað af mér annaðhvort í vinnslu eða í umsögnum
+* geta búið til beiðni fyrir leiki sem ég vil óska öðrum til að kynna
 
 ### "Stjórnandinn" verður: 
 * að setja upp gullnar reglur fyrir notendur sem annaðhvort setja upp nýjar hugmyndir og/eða umsagnir
