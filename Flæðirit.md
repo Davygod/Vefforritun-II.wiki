@@ -1,1 +1,1 @@
-![Mynd af Flæðiriti](/img/Flaedirit.drawio.png).
+![Mynd af Flæðiriti](https://github.com/Davygod/Vefforritun-II/blob/main/Flaedirit.drawio.png).
