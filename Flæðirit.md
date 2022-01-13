@@ -1,1 +1,1 @@
-![Mynd af Flæðiriti](.../img/Flaedirit.drawio.png).
+![Mynd af Flæðiriti](/img/Flaedirit.drawio.png).
