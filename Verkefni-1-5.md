@@ -57,3 +57,13 @@ Smíða skal vefapp eða vef útfrá verkefnalýsingu. Skoðað eru eftirfarandi
 1. Beining (e. routing) útfærslur
 
 ---
+## Verkefni 5 (25%)
+
+### Gagnavinnsla
+
+Skoðað eru eftirfarandi verkþættir í þessum hluta vefapps/vefs útfrá verkefnalýsingu:
+
+1. Gagnagrunnshönnun og lýsing gagna í vefkerfi 
+1. Uppsetning og stilling gagnagrunns eða vefþjónustu (td. API, ORM, SQL stored procedure osfrv) 
+1. Gagnavinnsla og fyrirspurnir 
+1. Uppsetning vefapps á miðlara og hýsing 
