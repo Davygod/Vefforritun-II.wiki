@@ -47,3 +47,13 @@ Smíða skal vefapp eða vef útfrá verkefnalýsingu. Skoðað eru eftirfarandi
     - notendavirkni og notkun
 
 ---
+## Verkefni 4 (25%)
+
+### Vefforritun 
+Smíða skal vefapp eða vef útfrá verkefnalýsingu. Skoðað eru eftirfarandi þættir í þessum hluta:
+
+1. Uppsetning og notkun með völdu framework eða hönnunarmynstri 
+1. Sérvirkni (vefforritun)
+1. Beining (e. routing) útfærslur
+
+---
