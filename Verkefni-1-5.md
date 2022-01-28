@@ -28,3 +28,22 @@ Fylgið viðurkenndu vinnuflæði fyrir vefþróun á appi t.d. Feature Branch W
 - Vinnið með [issues](https://docs.github.com/en/issues/tracking-your-work-with-issues/about-issues#filtering) þegar það á við í Github.
 
 ---
+## Verkefni 3 (25%)
+
+### Vef- og viðmótshönnun 
+Smíða skal vefapp eða vef útfrá verkefnalýsingu. Skoðað eru eftirfarandi þættir í þessum hluta:
+
+1. Uppsetning 
+    - responsive web design, mobile first.
+    - grindur (layout) 
+1. Viðmót (UI) 
+    - leturgerð,litir, útlit og lögun. (CSS)
+    - grafík (SVG) 
+1. Viðmótsforritun 
+    - einingar (menu, slider, loader osfrv) 
+    - kvikun
+1. Notendaupplifun (UX) 
+    - aðgengi
+    - notendavirkni og notkun
+
+---
